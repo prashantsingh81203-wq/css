@@ -1,0 +1,35 @@
+
+ body {
+     font-family: Arial, sans-serif;  
+      background-color: #eef2ff;    
+       color: #1e293b; 
+       width: 100vw;      
+         
+     } 
+     
+      .Card {
+         background-color:white; width: 400px;
+          margin: 60px; 
+           padding: 30px;         
+            border-radius: 12px;  
+             text-align: center; 
+             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            } 
+            
+            
+            h1 { color: #4f46e5;  
+            }
+            
+            
+             .highlight { background-color: #fef08a;    
+                font-weight: bold;
+             }
+.cardbsection{display: flex;
+   flex-direction: column;
+justify-content: center;
+align-items: center;
+margin: 30px;}
+
+.cardHeader{
+   background-color: red;
+}
