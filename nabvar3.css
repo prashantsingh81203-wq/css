@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar{
+   background-color: blue; 
+   display: flex;
+   padding: 30px;
+   text-align: center;
+   justify-content: space-between;
+   color: aliceblue;
+
+}
+.nav-items{
+   
+    display: flex;
+    gap: 20px;
+    text-decoration: none;
+    list-style: none;
+}

@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar{
+    background-color: red;
+    display: flex;
+    text-align: center;
+    text-decoration: none;
+    justify-content: space-between;
+    color: beige;
+    gap: 20px;
+    padding: 30px;
+}
+
+.nav-items{
+    text-decoration: none;
+    list-style: none;
+    gap: 20px;
+    display: flex;
+}
+
+.logo a{
+    list-style: none;
+    text-decoration: none;
+    background-color: bisque;
+    
+}
