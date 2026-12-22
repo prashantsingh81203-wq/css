@@ -29,6 +29,8 @@
 // else{
 //     console.log("i have not both thing")
 // }
+
+
 a = 10;
 b = 9;
 c =10;

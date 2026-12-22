@@ -1,0 +1,41 @@
+*{
+   margin: 0%;
+   padding: 0;
+   box-sizing: border-box; 
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 10px;
+    background-color: red;
+
+}
+.nav-items{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}  
+.logo a{
+    text-decoration: none;
+    color: wheat;
+    
+}
+.section{
+    text-align: center;
+
+}
+.name{
+    display: flex;
+    gap: 15px;
+    color:greenyellow;
+}
+.right{
+    height: 500px;
+    width: 485px;
+    background-image: url("../hotel.jpg");
+    background-size: contain;
+}
+
+button{
+    background-color: red;
+}

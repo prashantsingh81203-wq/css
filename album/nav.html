@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        background-color: burlywood;
+        padding: 20px;
+      }
+      .nav-items {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+      }
+      .logo a,
+      .nav-items li a,
+      .cta a {
+        text-decoration: none;
+      }
+      .section {
+        display: flex;
+        gap: 30px;
+      }
+
+      .right img {
+        height: 100px;
+        width: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="">LOGO</a>
+      </div>
+
+      <ul class="nav-items">
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+
+      <div class="cta">
+        <a href="tel:+9190909090">Call Now</a>
+      </div>
+    </nav>
+
+    <div class="section">
+      <div class="left">
+        <h1>This is the h1 heading</h1>
+        <p>This is the p tag</p>
+        <div class="box">
+          <button>Home</button>
+          <button>About</button>
+          <button>Services</button>
+        </div>
+      </div>
+      <div class="right">
+        <img src="../download.jpg" alt="" />
+      </div>
+    </div>
+  </body>
+</html>

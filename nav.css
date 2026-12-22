@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar{
+    color: darkorange;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+
+}
+.nav-items{
+    display:flex;
+    text-decoration: none;
+    list-style: none;
+gap:30px;
+}
+
+.logo a{
+    text-decoration: none;
+    list-style:none ;
+    color: blueviolet;
+}
+.cta button a{
+    text-decoration: none;
+    list-style: none;
+    background-color: rgb(158, 181, 164);
+}
