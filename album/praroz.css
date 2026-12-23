@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+display: flex;
+padding: 30px 20px;
+}
+.nav-items{
+    text-decoration: none;
+    gap: 96px;
+    list-style: none;
+    justify-content: space-between;
+    display: flex;
+}
+.logo a{
+    text-decoration: none;
+    gap: 5px;
+    display: flex;
+    
+}
+.box{
+    text-align: center;
+    color: darkslategrey;
+    font-weight: 900;
+
+}
+.section{
+    text-align: center;
+}
+.right{
+    background-image: url(../sea\ view.jpg);
+    height: 1820px;
+    width: 1450px;
+    background-size: cover;
+background-repeat: no-repeat;
+    box-sizing: border-box;
+    padding: 90;
+}
+
+
+
+.button{
+    background-color: aliceblue;
+} 
